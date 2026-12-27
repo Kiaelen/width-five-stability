@@ -1,0 +1,29 @@
+import ZRays
+
+#print axioms WidthFive.isGreatest
+#print axioms WidthFive.formula
+#print axioms WidthFive.twelve_by_five
+#print axioms WidthFive.one_third
+#print axioms WidthFive.period_eight
+#print axioms WidthFive.minimal
+#print axioms WidthFive.structural
+#print axioms WidthFive.optimal_structure
+#print axioms WidthFive.unique_partition
+#print axioms WidthFive.thresholdSharp
+#print axioms WidthFive.joint_stability
+#print axioms WidthFive.full_channels
+#print axioms WidthFive.Saturated.joint
+#print axioms WidthFive.saturated_iff
+#print axioms WidthFive.saturated_forced
+#print axioms WidthFive.fixed_deficit_upper
+#print axioms WidthFive.fixed_deficit_attainment
+#print axioms WidthFive.fixed_deficit_channels
+#print axioms WidthFive.at_optimum
+#print axioms WidthFive.before_impossible
+#print axioms WidthFive.least_start
+#print axioms WidthFive.refined_stability
+#print axioms WidthFive.matching_iff
+#print axioms WidthFive.whole_matching
+#print axioms WidthFive.doubled_span_iff
+#print axioms WidthFive.cone_bound
+#print axioms WidthFive.optimal_rays

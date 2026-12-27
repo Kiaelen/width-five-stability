@@ -1,0 +1,14 @@
+name = "widthFive"
+version = "1.0.0"
+defaultTargets = ["WidthFive"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+
+[[lean_lib]]
+name = "WidthFive"
+srcDir = "Lean5"
+roots = ["ZDefs", "ZFrame", "ZEdges", "ZDual", "ZCharge", "ZCertA", "ZCertB", "ZCertC", "ZCertD", "ZCertE", "ZHigh", "ZRelabel", "ZNormalize", "ZNoHigh", "ZAggregate", "ZBlock", "ZExceptionalLocal", "ZExceptionalSum", "ZExceptional", "ZUpper", "ZLowerBase", "ZLowerTables", "ZLower", "ZUnique", "ZFive", "ZCross", "ZShadow", "ZThreshold", "ZDefectBase", "ZSatTables", "ZSatBuild", "ZSharpBase", "ZClean", "ZNecessaryLocal", "ZNecessary", "ZSharpTail", "ZSharp", "ZRefined", "ZRays"]
+moreLeanArgs = ["-s32768", "-DwarningAsError=true"]
